@@ -3,10 +3,12 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
+#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
+
 namespace ArtWorks.Web.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialMigration : Migration
+    public partial class SeedTechnicsToDb : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -48,6 +50,20 @@ namespace ArtWorks.Web.Migrations
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_AspNetUsers", x => x.Id);
+                });
+
+            migrationBuilder.CreateTable(
+                name: "Technics",
+                columns: table => new
+                {
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    DisplayOrder = table.Column<int>(type: "int", nullable: false),
+                    Name = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Technics", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -156,6 +172,40 @@ namespace ArtWorks.Web.Migrations
                         onDelete: ReferentialAction.Cascade);
                 });
 
+            migrationBuilder.InsertData(
+                table: "Technics",
+                columns: new[] { "Id", "DisplayOrder", "Name" },
+                values: new object[,]
+                {
+                    { 1, 1, "Acryl" },
+                    { 2, 2, "Aquarel" },
+                    { 3, 3, "Aquarel & fineliner" },
+                    { 4, 4, "Aquatint" },
+                    { 5, 5, "Bister" },
+                    { 6, 6, "Balpen & markers" },
+                    { 7, 7, "Cement" },
+                    { 8, 8, "Ets" },
+                    { 9, 9, "Ets, droge naald" },
+                    { 10, 10, "Gemengde techniek" },
+                    { 11, 11, "Gouache" },
+                    { 12, 12, "Houtsnede" },
+                    { 13, 13, "Keramiek" },
+                    { 14, 14, "Klei" },
+                    { 15, 15, "Kleurpotlood" },
+                    { 16, 16, "Linosnede" },
+                    { 17, 17, "Nagellak" },
+                    { 18, 18, "Litho" },
+                    { 19, 19, "Offset druk" },
+                    { 20, 20, "Olieverf" },
+                    { 21, 21, "Oostindische inkt" },
+                    { 22, 22, "Opgehoogde zeefdruk" },
+                    { 23, 23, "PC grafiek" },
+                    { 24, 24, "Print op doek" },
+                    { 25, 25, "Print op fotopapier" },
+                    { 26, 26, "Resin" },
+                    { 27, 27, "Zeefdruk" }
+                });
+
             migrationBuilder.CreateIndex(
                 name: "IX_AspNetRoleClaims_RoleId",
                 table: "AspNetRoleClaims",
@@ -213,6 +263,9 @@ namespace ArtWorks.Web.Migrations
 
             migrationBuilder.DropTable(
                 name: "AspNetUserTokens");
+
+            migrationBuilder.DropTable(
+                name: "Technics");
 
             migrationBuilder.DropTable(
                 name: "AspNetRoles");

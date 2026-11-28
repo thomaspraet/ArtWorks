@@ -22,6 +22,190 @@ namespace ArtWorks.Web.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("ArtWorks.Web.Models.Technics", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("DisplayOrder")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Technics");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            DisplayOrder = 1,
+                            Name = "Acryl"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            DisplayOrder = 2,
+                            Name = "Aquarel"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            DisplayOrder = 3,
+                            Name = "Aquarel & fineliner"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            DisplayOrder = 4,
+                            Name = "Aquatint"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            DisplayOrder = 5,
+                            Name = "Bister"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            DisplayOrder = 6,
+                            Name = "Balpen & markers"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            DisplayOrder = 7,
+                            Name = "Cement"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            DisplayOrder = 8,
+                            Name = "Ets"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            DisplayOrder = 9,
+                            Name = "Ets, droge naald"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            DisplayOrder = 10,
+                            Name = "Gemengde techniek"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            DisplayOrder = 11,
+                            Name = "Gouache"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            DisplayOrder = 12,
+                            Name = "Houtsnede"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            DisplayOrder = 13,
+                            Name = "Keramiek"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            DisplayOrder = 14,
+                            Name = "Klei"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            DisplayOrder = 15,
+                            Name = "Kleurpotlood"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            DisplayOrder = 16,
+                            Name = "Linosnede"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            DisplayOrder = 17,
+                            Name = "Nagellak"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            DisplayOrder = 18,
+                            Name = "Litho"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            DisplayOrder = 19,
+                            Name = "Offset druk"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            DisplayOrder = 20,
+                            Name = "Olieverf"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            DisplayOrder = 21,
+                            Name = "Oostindische inkt"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            DisplayOrder = 22,
+                            Name = "Opgehoogde zeefdruk"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            DisplayOrder = 23,
+                            Name = "PC grafiek"
+                        },
+                        new
+                        {
+                            Id = 24,
+                            DisplayOrder = 24,
+                            Name = "Print op doek"
+                        },
+                        new
+                        {
+                            Id = 25,
+                            DisplayOrder = 25,
+                            Name = "Print op fotopapier"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            DisplayOrder = 26,
+                            Name = "Resin"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            DisplayOrder = 27,
+                            Name = "Zeefdruk"
+                        });
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
                 {
                     b.Property<string>("Id")

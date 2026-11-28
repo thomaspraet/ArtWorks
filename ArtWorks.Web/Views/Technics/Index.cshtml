@@ -1,3 +1,55 @@
-﻿<div class="container">
-    <h1>Technics</h1>
+﻿@using ArtWorks.Web.Models
+@model List<Technics>
+
+<div class="container py-5">
+    <div class="card border shadow-sm overflow-hidden">
+        <div class="card-header text-white py-3 d-flex align-items-center justify-content-between px-5" style="background: linear-gradient(to right, #84b133, #dfe057, #515c6a);">
+            <div>
+                <h5 class="mb-0 fw-bold"><i class="bi bi-grid me-2"></i>Technieken</h5>
+                <p class="mb-0 small" style="color: #FFF;">Beheer technieken</p>
+            </div>
+            <a asp-controller="Technics" asp-action="Create" class="btn btn-sm btn-outline-light fw-semibold d-inline-flex align-items-center gap-1">
+                <i class="bi bi-plus-lg"></i> Nieuwe Techniek
+            </a>
+        </div>
+        <div class="table-responsive px-5 py-2">
+            <table class="table-styled">
+                <thead>
+                    <tr class="container">
+                        <div class="row">
+                            <div class="col-sm mt-4 mb-3 fw-bold">
+                                Techniek
+                            </div>
+                            <div class="col-sm mt-4 mb-3 fw-bold">
+                                Display Order
+                            </div>
+                            <div class="col-sm mt-4 mb-3 text-end fw-bold">
+                                Acties
+                            </div>
+                        </div>
+                        
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var technic in Model)
+                    {
+                        <tr>
+                            <div class="row">
+                                <div class="col-sm mt-4 mb-3">
+                                    @technic.Name
+                                </div>
+                                <div class="col-sm mt-4 mb-3">
+                                    @technic.DisplayOrder
+                                </div>
+                                <div class="col-sm mt-4 mb-3 text-end">
+                                    <a href="#" class="btn btn-sm btn-outline-success me-1"><i class="bi bi-pencil-square me-1"></i>Edit</a>
+                                    <a href="#" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash me-1"></i>Delete</a>
+                                </div>
+                            </div>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
 </div>

@@ -11,7 +11,7 @@ namespace ArtWorks.Web.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Copyright()
         {
             return View();
         }

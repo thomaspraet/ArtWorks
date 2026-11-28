@@ -16,7 +16,7 @@ namespace ArtWorks.Web.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder) 
         {
-            //base.OnModelCreating(modelBuilder);
+            base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Technics>().HasData(
 
             new Technics { Id = 1, DisplayOrder = 1, Name = "Acryl" },
@@ -51,4 +51,3 @@ namespace ArtWorks.Web.Data
         }
     }
 }
-
