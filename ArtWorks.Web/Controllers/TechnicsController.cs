@@ -1,6 +1,7 @@
 ﻿using ArtWorks.Web.Data;
 using ArtWorks.Web.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.ModelBinding;
 
 namespace ArtWorks.Web.Controllers
 {
@@ -29,5 +30,34 @@ namespace ArtWorks.Web.Controllers
             _context.SaveChanges();
             return RedirectToAction("Index");
         }
+        public IActionResult Update(int? id)
+        {
+            if (id == 0 || id == null)
+            {
+                return NotFound();
+            }
+
+            var technic = _context.Technics.Find(id);
+            if (technic == null)
+            {
+                return NotFound();
+            }
+
+            return View(technic);
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        [ActionName("Update")]
+        public IActionResult UpdatePOST(Technics technics)
+        {
+            if (ModelState.IsValid)
+            {
+                _context.Technics.Update(technics);
+                _context.SaveChanges();
+                return RedirectToAction("Index");
+            }
+            return View();
+        }
+        
     }
 }

@@ -31,19 +31,19 @@
                     </tr>
                 </thead>
                 <tbody>
-                    @foreach (var technic in Model)
+                    @foreach (var obj in Model)
                     {
                         <tr>
                             <div class="row">
                                 <div class="col-sm mt-4 mb-3">
-                                    @technic.Name
+                                    @obj.Name
                                 </div>
                                 <div class="col-sm mt-4 mb-3">
-                                    @technic.DisplayOrder
+                                    @obj.DisplayOrder
                                 </div>
                                 <div class="col-sm mt-4 mb-3 text-end">
-                                    <a href="#" class="btn btn-sm btn-outline-success me-1"><i class="bi bi-pencil-square me-1"></i>Edit</a>
-                                    <a href="#" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash me-1"></i>Delete</a>
+                                    <a asp-action="Update" asp-route-id="@obj.Id" class="btn btn-sm btn-outline-success me-2"><i class="bi bi-pencil-square me-2"></i>Edit</a>
+                                    <a asp-action="Delete" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash me-1"></i>Delete</a>
                                 </div>
                             </div>
                         </tr>
