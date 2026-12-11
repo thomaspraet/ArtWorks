@@ -1,8 +1,8 @@
-﻿using ArtWorks.Web.Models;
+﻿using ArtWorks.Models;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
-namespace ArtWorks.Web.Data
+namespace ArtWorks.DataAccess.Data
 {
     public class ApplicationDbContext : IdentityDbContext
     {

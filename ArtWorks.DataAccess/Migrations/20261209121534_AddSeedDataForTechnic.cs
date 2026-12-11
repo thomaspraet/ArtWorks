@@ -4,7 +4,7 @@
 
 #pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
 
-namespace ArtWorks.Web.Migrations
+namespace ArtWorks.DataAccess.Migrations
 {
     /// <inheritdoc />
     public partial class AddSeedDataForTechnic : Migration

@@ -1,4 +1,4 @@
-using ArtWorks.Web.Models;
+using ArtWorks.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 

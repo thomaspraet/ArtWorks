@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="ArtWorks.Business/ArtWorks.Business.csproj" Id="86e5905e-db19-4f21-8dfb-8881e8fb0e02" />
+  <Project Path="ArtWorks.DataAccess/ArtWorks.DataAccess.csproj" Id="fcaa3c56-9e6c-49d7-b69d-3fed8c67c30b" />
+  <Project Path="ArtWorks.Models/ArtWorks.Models.csproj" Id="0137d6e9-2b34-4b14-9acc-cdb910149ba0" />
+  <Project Path="ArtWorks.Utility/ArtWorks.Utility.csproj" Id="95978d86-2074-4018-9822-0c5dda7c9b2c" />
   <Project Path="ArtWorks.Web/ArtWorks.Web.csproj" />
 </Solution>

@@ -20,4 +20,13 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.16" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArtWorks.Business\ArtWorks.Business.csproj" />
+    <ProjectReference Include="..\ArtWorks.DataAccess\ArtWorks.DataAccess.csproj" />
+  </ItemGroup>
+
 </Project>

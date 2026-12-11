@@ -1,4 +1,4 @@
-﻿namespace ArtWorks.Web.Models
+﻿namespace ArtWorks.Models
 {
     public class Technic
     {

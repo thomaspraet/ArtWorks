@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace ArtWorks.Web.Migrations
+namespace ArtWorks.DataAccess.Migrations
 {
     /// <inheritdoc />
     public partial class InitialMigration : Migration
