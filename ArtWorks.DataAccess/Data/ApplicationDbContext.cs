@@ -47,6 +47,20 @@ namespace ArtWorks.DataAccess.Data
                 new Technic { Id = 27, Name = "Zeefdruk" }
 
             );
+
+            builder.Entity<Artist>().HasData(
+                new Artist { Id = 1, FirstName = "Nancy", LastName = "Bailleux", BirthPlace = "Antwerpen", BirthYear = 1964 },
+                new Artist { Id = 2, LastName = "Banksy", BirthPlace = "Yate (UK)", BirthYear = 1974 },
+                new Artist { Id = 3, FirstName = "Gerrit", LastName = "Baten", BirthPlace = "Aalst", BirthYear = 1959 },
+                new Artist { Id = 4, FirstName = "Etienne", LastName = "Bauwens", BirthPlace = "Aalst", BirthYear = 1930 },
+                new Artist { Id = 5, FirstName = "Geert", LastName = "Bauwens", BirthPlace = "Aalst", BirthYear = 1961 },
+                new Artist { Id = 6, FirstName = "René", LastName = "Bekaert", BirthPlace = "Aalst", BirthYear = 1938 },
+                new Artist { Id = 7, FirstName = "André", LastName = "Berner", BirthPlace = "Vilvoorde", BirthYear = 1955 },
+                new Artist { Id = 8, FirstName = "Walter", LastName = "Brems", BirthPlace = "Reet", BirthYear = 1947 },
+                new Artist { Id = 9, FirstName = "Pedro", LastName = "Brugada", BirthPlace = "Girona (ESP)", BirthYear = 1952 },
+                new Artist { Id = 10, FirstName = "André", LastName = "Bruylandt", BirthPlace = "Onkerzele", BirthYear = 1944 }
+
+            );
         }
 
     }

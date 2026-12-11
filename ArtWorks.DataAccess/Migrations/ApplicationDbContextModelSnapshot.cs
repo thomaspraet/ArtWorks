@@ -46,6 +46,88 @@ namespace ArtWorks.DataAccess.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Artists");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            BirthPlace = "Antwerpen",
+                            BirthYear = 1964,
+                            FirstName = "Nancy",
+                            LastName = "Bailleux"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            BirthPlace = "Yate (UK)",
+                            BirthYear = 1974,
+                            FirstName = "",
+                            LastName = "Banksy"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1959,
+                            FirstName = "Gerrit",
+                            LastName = "Baten"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1930,
+                            FirstName = "Etienne",
+                            LastName = "Bauwens"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1961,
+                            FirstName = "Geert",
+                            LastName = "Bauwens"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1938,
+                            FirstName = "René",
+                            LastName = "Bekaert"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            BirthPlace = "Vilvoorde",
+                            BirthYear = 1955,
+                            FirstName = "André",
+                            LastName = "Berner"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            BirthPlace = "Reet",
+                            BirthYear = 1947,
+                            FirstName = "Walter",
+                            LastName = "Brems"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            BirthPlace = "Girona (ESP)",
+                            BirthYear = 1952,
+                            FirstName = "Pedro",
+                            LastName = "Brugada"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            BirthPlace = "Onkerzele",
+                            BirthYear = 1944,
+                            FirstName = "André",
+                            LastName = "Bruylandt"
+                        });
                 });
 
             modelBuilder.Entity("ArtWorks.Models.Technic", b =>
