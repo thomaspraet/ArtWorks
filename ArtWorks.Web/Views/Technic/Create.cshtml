@@ -1,0 +1,30 @@
+@model Technic
+
+<div class="container-fluid py-4">
+    <div class="card border shadow-sm overflow-hidden">
+        <div class="card-header text-white py-3 px-4" style="background: linear-gradient(to right, #84b133, #515c6a, #dfe056);">
+            <h5 class="mb-0 fw-bold"><i class="bi bi-plus-lg me-2"></i>Maak nieuwe techniek aan</h5>
+            <p class="mb-0 small" style="color: #eeeeee;">Voeg een nieuwe techniek toe</p>
+        </div>
+        <div class="card-body p-4">
+            <form method=post asp-action="Create">
+                <div class="mb-4">
+                
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="form-group pb-3">
+                        <label asp-for="Name" class="control-label"></label>
+                        <input asp-for="Name" class="form-control" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <input type="submit" value="Maak aan" class="btn btn-outline-success" /> &nbsp;&nbsp;
+                        <a asp-action="Index" class="btn btn-outline-secondary">Terug naar lijst</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
