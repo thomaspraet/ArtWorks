@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace ArtWorks.DataAccess.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20261211160228_AddedSeedDataForArtist")]
-    partial class AddedSeedDataForArtist
+    [Migration("20261211203023_AddProductToDb")]
+    partial class AddProductToDb
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -130,7 +130,496 @@ namespace ArtWorks.DataAccess.Migrations
                             BirthYear = 1944,
                             FirstName = "André",
                             LastName = "Bruylandt"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            BirthPlace = "Gent",
+                            BirthYear = 1967,
+                            FirstName = "Randall",
+                            LastName = "Casaer"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Roland",
+                            LastName = "Cobbaut"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Claire",
+                            LastName = "Cocquyt"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            BirthPlace = "Sint-Niklaas",
+                            BirthYear = 1934,
+                            FirstName = "Raf",
+                            LastName = "Coorevits"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            BirthPlace = "Gent",
+                            BirthYear = 1950,
+                            FirstName = "Tony",
+                            LastName = "De Bruycker"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            BirthPlace = "Gent",
+                            BirthYear = 1974,
+                            FirstName = "Vigdis",
+                            LastName = "De Cauter"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            BirthPlace = "Wenduine",
+                            BirthYear = 1927,
+                            FirstName = "Paul",
+                            LastName = "Decq"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            BirthPlace = "Wichelen",
+                            BirthYear = 1919,
+                            FirstName = "Jeanne",
+                            LastName = "De Dijn"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            BirthPlace = "Bornem",
+                            BirthYear = 1955,
+                            FirstName = "Robert",
+                            LastName = "De keersmaecker"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1934,
+                            FirstName = "Luc",
+                            LastName = "De Mot"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            BirthPlace = "Gent",
+                            BirthYear = 1976,
+                            FirstName = "Pieter",
+                            LastName = "De Poortere"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            BirthPlace = "Roeselare",
+                            BirthYear = 1951,
+                            FirstName = "Gino",
+                            LastName = "Dermaut"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1953,
+                            FirstName = "Paul",
+                            LastName = "De Ryck"
+                        },
+                        new
+                        {
+                            Id = 24,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1916,
+                            FirstName = "Jozef",
+                            LastName = "De Schrijver"
+                        },
+                        new
+                        {
+                            Id = 25,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1939,
+                            FirstName = "François",
+                            LastName = "Deshommes"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1938,
+                            FirstName = "Theo",
+                            LastName = "De Smedt"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1952,
+                            FirstName = "Leen",
+                            LastName = "De Vos"
+                        },
+                        new
+                        {
+                            Id = 28,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1934,
+                            FirstName = "Frans",
+                            LastName = "De Vree"
+                        },
+                        new
+                        {
+                            Id = 29,
+                            BirthPlace = "Sint-Niklaas",
+                            BirthYear = 1942,
+                            FirstName = "Paul",
+                            LastName = "De Vylder"
+                        },
+                        new
+                        {
+                            Id = 30,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Ignace",
+                            LastName = "Dierickx"
+                        },
+                        new
+                        {
+                            Id = 31,
+                            BirthPlace = "Geraardsbergen",
+                            BirthYear = 1968,
+                            FirstName = "Hans",
+                            LastName = "Droesbeke"
+                        },
+                        new
+                        {
+                            Id = 32,
+                            BirthPlace = "Watervliet",
+                            BirthYear = 1936,
+                            FirstName = "Ronald",
+                            LastName = "Ergo"
+                        },
+                        new
+                        {
+                            Id = 33,
+                            BirthPlace = "Gent",
+                            BirthYear = 0,
+                            FirstName = "",
+                            LastName = "Expha"
+                        },
+                        new
+                        {
+                            Id = 34,
+                            BirthPlace = "Buenos Aires (ARG)",
+                            BirthYear = 1907,
+                            FirstName = "Leonor",
+                            LastName = "Fini"
+                        },
+                        new
+                        {
+                            Id = 35,
+                            BirthPlace = "Merksem",
+                            BirthYear = 1942,
+                            FirstName = "Rafaël",
+                            LastName = "Gorsen"
+                        },
+                        new
+                        {
+                            Id = 36,
+                            BirthPlace = "Gent",
+                            BirthYear = 1951,
+                            FirstName = "Daniël",
+                            LastName = "Hardyns"
+                        },
+                        new
+                        {
+                            Id = 37,
+                            BirthPlace = "Westdorpe (NL)",
+                            BirthYear = 1955,
+                            FirstName = "Henri",
+                            LastName = "Hemelsoet"
+                        },
+                        new
+                        {
+                            Id = 38,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1931,
+                            FirstName = "Eveline",
+                            LastName = "Henderickx"
+                        },
+                        new
+                        {
+                            Id = 39,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Carla",
+                            LastName = "Heuvinck"
+                        },
+                        new
+                        {
+                            Id = 40,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1941,
+                            FirstName = "Luc",
+                            LastName = "Hoenraet"
+                        },
+                        new
+                        {
+                            Id = 41,
+                            BirthPlace = "Hofstade",
+                            BirthYear = 1936,
+                            FirstName = "Achiel",
+                            LastName = "Hutsebaut"
+                        },
+                        new
+                        {
+                            Id = 42,
+                            BirthPlace = "Gent",
+                            BirthYear = 1922,
+                            FirstName = "Octave",
+                            LastName = "Landuyt"
+                        },
+                        new
+                        {
+                            Id = 43,
+                            BirthPlace = "Denderbelle",
+                            BirthYear = 1927,
+                            FirstName = "Fons",
+                            LastName = "Macharis"
+                        },
+                        new
+                        {
+                            Id = 44,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1959,
+                            FirstName = "Mik",
+                            LastName = "Maes"
+                        },
+                        new
+                        {
+                            Id = 45,
+                            BirthPlace = "Nieuwpoort",
+                            BirthYear = 1963,
+                            FirstName = "",
+                            LastName = "MarieAnge"
+                        },
+                        new
+                        {
+                            Id = 46,
+                            BirthPlace = "Idegem",
+                            BirthYear = 1929,
+                            FirstName = "Frans",
+                            LastName = "Minnaert"
+                        },
+                        new
+                        {
+                            Id = 47,
+                            BirthPlace = "Köln (GER)",
+                            BirthYear = 1929,
+                            FirstName = "Wilhelm",
+                            LastName = "Mechnig"
+                        },
+                        new
+                        {
+                            Id = 48,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Martina",
+                            LastName = "Mory"
+                        },
+                        new
+                        {
+                            Id = 49,
+                            BirthPlace = "Waregem",
+                            BirthYear = 1958,
+                            FirstName = "Geert",
+                            LastName = "Opsomer"
+                        },
+                        new
+                        {
+                            Id = 50,
+                            BirthPlace = "Mariakerke",
+                            BirthYear = 1932,
+                            FirstName = "Achiel",
+                            LastName = "Pauwels"
+                        },
+                        new
+                        {
+                            Id = 51,
+                            BirthPlace = "Aspelare",
+                            BirthYear = 1938,
+                            FirstName = "Dany",
+                            LastName = "Persoons"
+                        },
+                        new
+                        {
+                            Id = 52,
+                            BirthPlace = "Lede",
+                            BirthYear = 1870,
+                            FirstName = "Cyriel",
+                            LastName = "Poep"
+                        },
+                        new
+                        {
+                            Id = 53,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Brigitta",
+                            LastName = "Praet"
+                        },
+                        new
+                        {
+                            Id = 54,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1988,
+                            FirstName = "Matteas",
+                            LastName = "Praet"
+                        },
+                        new
+                        {
+                            Id = 55,
+                            BirthPlace = "",
+                            BirthYear = 1951,
+                            FirstName = "Paul",
+                            LastName = "Ryckaert"
+                        },
+                        new
+                        {
+                            Id = 56,
+                            BirthPlace = "Sint-Niklaas",
+                            BirthYear = 1942,
+                            FirstName = "André",
+                            LastName = "Roelant"
+                        },
+                        new
+                        {
+                            Id = 57,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1942,
+                            FirstName = "Walter",
+                            LastName = "Schelfhout"
+                        },
+                        new
+                        {
+                            Id = 58,
+                            BirthPlace = "Dendermonde",
+                            BirthYear = 1954,
+                            FirstName = "Guy",
+                            LastName = "Smet"
+                        },
+                        new
+                        {
+                            Id = 59,
+                            BirthPlace = "Borgerhout",
+                            BirthYear = 1977,
+                            FirstName = "Jeroom",
+                            LastName = "Snelders"
+                        },
+                        new
+                        {
+                            Id = 60,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1929,
+                            FirstName = "Paul",
+                            LastName = "Van den Abeele"
+                        },
+                        new
+                        {
+                            Id = 61,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1949,
+                            FirstName = "Guy",
+                            LastName = "Van den Eeckhaut"
+                        },
+                        new
+                        {
+                            Id = 62,
+                            BirthPlace = "Hemiksem",
+                            BirthYear = 1927,
+                            FirstName = "Jan",
+                            LastName = "Van Der Aa"
+                        },
+                        new
+                        {
+                            Id = 63,
+                            BirthPlace = "Aalst",
+                            BirthYear = 1951,
+                            FirstName = "Jean-Paul",
+                            LastName = "van der Poorten"
+                        },
+                        new
+                        {
+                            Id = 64,
+                            BirthPlace = "Brugge",
+                            BirthYear = 1948,
+                            FirstName = "Rika",
+                            LastName = "Van Dyke"
+                        },
+                        new
+                        {
+                            Id = 65,
+                            BirthPlace = "Wetteren",
+                            BirthYear = 1979,
+                            FirstName = "Tom",
+                            LastName = "Verhoeven"
+                        },
+                        new
+                        {
+                            Id = 66,
+                            BirthPlace = "Blankenberge",
+                            BirthYear = 1933,
+                            FirstName = "Roger",
+                            LastName = "Wittewrongel"
+                        },
+                        new
+                        {
+                            Id = 67,
+                            BirthPlace = "Tokyo (JAP)",
+                            BirthYear = 1963,
+                            FirstName = "Kimiko",
+                            LastName = "Yoshida"
+                        },
+                        new
+                        {
+                            Id = 68,
+                            BirthPlace = "",
+                            BirthYear = 0,
+                            FirstName = "Jacky",
+                            LastName = "Zegers"
                         });
+                });
+
+            modelBuilder.Entity("ArtWorks.Models.Product", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Dimensions")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImageUrl")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Products");
                 });
 
             modelBuilder.Entity("ArtWorks.Models.Technic", b =>
