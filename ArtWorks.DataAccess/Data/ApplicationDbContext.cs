@@ -12,6 +12,7 @@ namespace ArtWorks.DataAccess.Data
         }
 
         public DbSet<Technic> Technics { get; set; }
+        public DbSet<Artist> Artists { get; set; }
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
