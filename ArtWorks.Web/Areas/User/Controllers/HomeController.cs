@@ -2,8 +2,9 @@ using ArtWorks.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
-namespace ArtWorks.Web.Controllers
+namespace ArtWorks.Web.Areas.User.Controllers
 {
+    [Area("User")]
     public class HomeController : Controller
     {
         public IActionResult Index()

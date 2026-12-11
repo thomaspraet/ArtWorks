@@ -3,8 +3,9 @@ using ArtWorks.DataAccess.Data;
 using ArtWorks.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace ArtWorks.Web.Controllers
+namespace ArtWorks.Web.Areas.Admin.Controllers
 {
+    [Area("Admin")]
     public class TechnicController : Controller
     {
         private readonly ITechnicService _technicService;
