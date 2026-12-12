@@ -14,10 +14,10 @@ namespace ArtWorks.Models
         [Display(Name = "Afmeting in mm, LxB(xH)")]
         [Required]
         public string Dimensions { get; set; } = string.Empty;
-        //public Technic? Technic { get; set; }
-        //public int TechnicId { get; set; }
-        //public Artist? Artist { get; set; }
-        //public int ArtistId { get; set; }
+        public Technic? Technic { get; set; }
+        public int TechnicId { get; set; }
+        public Artist? Artist { get; set; }
+        public int ArtistId { get; set; }
         [ValidateNever]
         [Required]
         public string? ImageUrl { get; set; } = string.Empty;

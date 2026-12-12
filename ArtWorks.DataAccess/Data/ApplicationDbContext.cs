@@ -102,9 +102,9 @@ new Artist { Id = 49, FirstName = "Geert", LastName = "Opsomer", BirthPlace = "W
 new Artist { Id = 50, FirstName = "Achiel", LastName = "Pauwels", BirthPlace = "Mariakerke", BirthYear = 1932 },
 new Artist { Id = 51, FirstName = "Dany", LastName = "Persoons", BirthPlace = "Aspelare", BirthYear= 1938 },
 new Artist { Id = 52, FirstName = "Cyriel", LastName = "Poep", BirthPlace = "Lede", BirthYear = 1870 },
-new Artist { Id = 53, FirstName = "Brigitta", LastName = "Praet", BirthPlace = "", BirthYear = 0000 },
+new Artist { Id = 53, FirstName = "Brigitta", LastName = "Praet", BirthPlace = "Wichelen", BirthYear = 1959 },
 new Artist { Id = 54, FirstName = "Matteas", LastName = "Praet", BirthPlace = "Aalst", BirthYear = 1988 },
-new Artist { Id = 55, FirstName = "Paul", LastName = "Ryckaert", BirthPlace = "", BirthYear = 1951 },
+new Artist { Id = 55, FirstName = "Paul", LastName = "Ryckaert", BirthPlace = "Waarschoot", BirthYear = 1951 },
 new Artist { Id = 56, FirstName = "André", LastName = "Roelant", BirthPlace = "Sint-Niklaas", BirthYear = 1942 },
 new Artist { Id = 57, FirstName = "Walter", LastName = "Schelfhout", BirthPlace = "Aalst", BirthYear = 1942 },
 new Artist { Id = 58, FirstName = "Guy", LastName = "Smet", BirthPlace = "Dendermonde", BirthYear = 1954 },
@@ -122,7 +122,85 @@ new Artist { Id = 68, FirstName = "Jacky", LastName = "Zegers", BirthPlace = "",
 
             );
 
-            
+            builder.Entity<Product>().HasData(
+                new Product
+                {
+                    Id = 1,
+                    Title = "geen titel",
+                    Dimensions = "90 x 65",
+                    ArtistId = 1,
+                    TechnicId = 2,
+                    ImageUrl = "~/images/NBAIL001.png"
+                },
+
+                new Product
+                {
+                    Id = 2,
+                    Title = "De Avond",
+                    Dimensions = "198x220",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/EBAU002.png"
+                
+                
+                },
+                
+                new Product
+                {
+                    Id = 3,
+                    Title = "Niets is definitief behalve de dood",
+                    Dimensions = "245x320",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/EBAU001.png"
+                
+                },
+                
+                new Product
+                {
+                    Id = 4,
+                    Title = "Dromen zijn de vleugels van de nacht",
+                    Dimensions = "200x215",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/EBAU003.png"
+                
+                },
+                
+                new Product
+                {
+                    Id = 5,
+                    Title = "Geisha Hoerke",
+                    Dimensions = "240x210",
+                    ArtistId = 21,
+                    TechnicId = 12,
+                    ImageUrl = "~/images/PDP001.png"
+                
+                },
+                
+                new Product
+                {
+                    Id = 6,
+                    Title = "De zeven leeftijden van de mens",
+                    Dimensions = "200x195",
+                    ArtistId = 9,
+                    TechnicId = 27,
+                    ImageUrl = "~/images/PBRU001.png"
+                
+                },
+                
+                new Product
+                {
+                    Id = 7,
+                    Title = "geen titel",
+                    Dimensions = "297x210",
+                    ArtistId = 7,
+                    TechnicId = 27,
+                    ImageUrl = "~/images/ABER002.png"
+                
+                }
+                
+            );
         }
     }
 }
