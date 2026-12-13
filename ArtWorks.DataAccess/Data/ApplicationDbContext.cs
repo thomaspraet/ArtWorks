@@ -195,7 +195,7 @@ new Artist { Id = 68, FirstName = "Jacky", LastName = "Zegers", BirthPlace = "",
                     Title = "geen titel",
                     Dimensions = "297x210",
                     ArtistId = 7,
-                    TechnicId = 27,
+                    TechnicId = 2,
                     ImageUrl = "~/images/ABER002.png"
                 
                 }

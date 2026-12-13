@@ -689,7 +689,7 @@ namespace ArtWorks.DataAccess.Migrations
                             ArtistId = 7,
                             Dimensions = "297x210",
                             ImageUrl = "~/images/ABER002.png",
-                            TechnicId = 27,
+                            TechnicId = 2,
                             Title = "geen titel"
                         });
                 });

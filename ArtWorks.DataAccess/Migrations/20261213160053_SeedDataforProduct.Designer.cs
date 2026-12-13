@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace ArtWorks.DataAccess.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20261211203023_AddProductToDb")]
-    partial class AddProductToDb
+    [Migration("20261213160053_SeedDataforProduct")]
+    partial class SeedDataforProduct
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -470,8 +470,8 @@ namespace ArtWorks.DataAccess.Migrations
                         new
                         {
                             Id = 53,
-                            BirthPlace = "",
-                            BirthYear = 0,
+                            BirthPlace = "Wichelen",
+                            BirthYear = 1959,
                             FirstName = "Brigitta",
                             LastName = "Praet"
                         },
@@ -486,7 +486,7 @@ namespace ArtWorks.DataAccess.Migrations
                         new
                         {
                             Id = 55,
-                            BirthPlace = "",
+                            BirthPlace = "Waarschoot",
                             BirthYear = 1951,
                             FirstName = "Paul",
                             LastName = "Ryckaert"
@@ -605,6 +605,9 @@ namespace ArtWorks.DataAccess.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int>("ArtistId")
+                        .HasColumnType("int");
+
                     b.Property<string>("Dimensions")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -613,13 +616,85 @@ namespace ArtWorks.DataAccess.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<int>("TechnicId")
+                        .HasColumnType("int");
+
                     b.Property<string>("Title")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
+                    b.HasIndex("ArtistId");
+
+                    b.HasIndex("TechnicId");
+
                     b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            ArtistId = 1,
+                            Dimensions = "90 x 65",
+                            ImageUrl = "~/images/NBAIL001.png",
+                            TechnicId = 2,
+                            Title = "geen titel"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            ArtistId = 4,
+                            Dimensions = "198x220",
+                            ImageUrl = "~/images/EBAU002.png",
+                            TechnicId = 16,
+                            Title = "De Avond"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            ArtistId = 4,
+                            Dimensions = "245x320",
+                            ImageUrl = "~/images/EBAU001.png",
+                            TechnicId = 16,
+                            Title = "Niets is definitief behalve de dood"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            ArtistId = 4,
+                            Dimensions = "200x215",
+                            ImageUrl = "~/images/EBAU003.png",
+                            TechnicId = 16,
+                            Title = "Dromen zijn de vleugels van de nacht"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            ArtistId = 21,
+                            Dimensions = "240x210",
+                            ImageUrl = "~/images/PDP001.png",
+                            TechnicId = 12,
+                            Title = "Geisha Hoerke"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            ArtistId = 9,
+                            Dimensions = "200x195",
+                            ImageUrl = "~/images/PBRU001.png",
+                            TechnicId = 27,
+                            Title = "De zeven leeftijden van de mens"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            ArtistId = 7,
+                            Dimensions = "297x210",
+                            ImageUrl = "~/images/ABER002.png",
+                            TechnicId = 2,
+                            Title = "geen titel"
+                        });
                 });
 
             modelBuilder.Entity("ArtWorks.Models.Technic", b =>
@@ -976,6 +1051,25 @@ namespace ArtWorks.DataAccess.Migrations
                     b.HasKey("UserId", "LoginProvider", "Name");
 
                     b.ToTable("AspNetUserTokens", (string)null);
+                });
+
+            modelBuilder.Entity("ArtWorks.Models.Product", b =>
+                {
+                    b.HasOne("ArtWorks.Models.Artist", "Artist")
+                        .WithMany()
+                        .HasForeignKey("ArtistId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("ArtWorks.Models.Technic", "Technic")
+                        .WithMany()
+                        .HasForeignKey("TechnicId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Artist");
+
+                    b.Navigation("Technic");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>

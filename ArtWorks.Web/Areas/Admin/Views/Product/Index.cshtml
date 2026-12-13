@@ -15,36 +15,41 @@
             <table class="table-styled">
                 <thead>
                     <tr>
-                        <th>Titel</th>
-                        <th>Afmetingen</th>
-                        <th>Afbeelding</th>
-                        <th class="text-end">Actions</th>
+                        <th width="25%">Titel</th>
+                        <th width="10%">Afmetingen</th>
+                        <th width="10%">Afbeelding</th>
+                        <th width="15%">Techniek naam</th>
+                        <th width="15%">Kunstenaar naam</th>
+                        <th width="20%" class="text-end">Actions</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- Sample Row - Students will replace with @@foreach loop -->
-                    <tr>
-                        @foreach (var item in Model)
-                        {
-                            <tr>
-                                <td>
-                                    @Html.DisplayFor(model => item.Title)
-                                </td>
-                                <td>
-                                    @Html.DisplayFor(model => item.Dimensions)
-                                </td>
-                                <td>
-                                    @Html.DisplayFor(model => item.ImageUrl)
-                                </td>
-                                <td class="text-end">
-                                    <a class="btn btn-outline-success" asp-action="Edit" asp-route-id="@item.Id">Edit</a> &nbsp;&nbsp;
-                                    <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
-                                </td>
-                            </tr>
-                        }
-                        
-                    </tbody>
-                </table>
-            </div>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                @Html.DisplayFor(model => item.Title)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(model => item.Dimensions)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(model => item.ImageUrl)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(model => item.Technic.Name)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(model => item.Artist.FirstName)&nbsp;@Html.DisplayFor(model => item.Artist.LastName)
+                            </td>
+                            <td class="text-end">
+                                <a class="btn btn-outline-success" asp-action="Edit" asp-route-id="@item.Id">Edit</a> &nbsp;&nbsp;
+                                <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                            </td>
+                        </tr>
+                    }   
+                </tbody>
+            </table>
         </div>
     </div>
+</div>

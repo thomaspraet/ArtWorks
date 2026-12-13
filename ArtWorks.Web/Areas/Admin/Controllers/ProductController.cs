@@ -1,6 +1,7 @@
 ﻿using ArtWorks.Business.Services.IServices;
 using ArtWorks.DataAccess.Data;
 using ArtWorks.Models;
+using Humanizer;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ArtWorks.Web.Areas.Admin.Controllers
@@ -8,54 +9,39 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
     [Area("Admin")]
     public class ProductController : Controller
     {
-        private readonly IProductService _artistService;
+        private readonly IProductService _productService;
 
-        public ProductController(IProductService artistService)
+        public ProductController(IProductService productService)
         {
-            _artistService = artistService;
+            _productService = productService;
         }
         public async Task<IActionResult> Index()
         {
-            var artists = await _artistService.GetAllProductsAsync();
-            return View(artists);
+            var products = await _productService.GetAllProductsAsync(true, true);
+            return View(products);
         }
-        public async Task<IActionResult> Create()
+        
+        public async Task<IActionResult> CreUp(int? id)
         {
-            return View();
-        }
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        [ActionName("Create")]
-        public async Task<IActionResult> CreatePOST(Product artist)
-        {
-            if (ModelState.IsValid)
-            {
-                await _artistService.CreateProductAsync(artist);
-                return RedirectToAction("Index");
-            }
-            return View();
-        }
-        public async Task<IActionResult> Edit(int? id)
-        {
-            if(id == null || id == 0)
+            if (id == null || id == 0)
             {
                 return NotFound();
             }
-            var artist = await _artistService.GetProductByIdAsync(id.Value);
-            if (artist == null)
+            var product = await _productService.GetProductByIdAsync(id.Value);
+            if (product == null)
             {
                 return NotFound();
             }
-            return View(artist);
+            return View(product);
         }
         [HttpPost]
         [ValidateAntiForgeryToken]
-        [ActionName("Edit")]
-        public async Task<IActionResult> EditPOST(Product artist)
+        [ActionName("CreUp")]
+        public async Task<IActionResult> CreUpPOST(Product product)
         {
             if (ModelState.IsValid)
             {
-                await _artistService.EditProductAsync(artist);
+                await _productService.EditProductAsync(product);
                 return RedirectToAction("Index");
             }
             return View();
@@ -67,19 +53,19 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
             {
                 return NotFound();
             }
-            var artist = await _artistService.GetProductByIdAsync(id.Value);
-            if (artist == null)
+            var product = await _productService.GetProductByIdAsync(id.Value);
+            if (product == null)
             {
                 return NotFound();
             }
-            return View(artist);
+            return View(product);
         }
         [HttpPost]
         [ValidateAntiForgeryToken]
         [ActionName("Delete")]
         public async Task<IActionResult> DeletePOST(int id)
         {
-            await _artistService.DeleteProductAsync(id);
+            await _productService.DeleteProductAsync(id);
             return RedirectToAction("Index");
         }
     }
