@@ -17,9 +17,21 @@ namespace ArtWorks.Business.Services
             _context = context;
         }
 
-        public async Task<IEnumerable<Product>> GetAllProductsAsync()
+        public async Task<IEnumerable<Product>> GetAllProductsAsync(bool includeTechnic = false, bool includeArtist = false)
         {
-            return await _context.Products.ToListAsync();
+            if (includeTechnic && includeArtist)
+            {
+                return await _context.Products
+                    .Include(p => p.Technic)
+                    .Include(p => p.Artist)
+                    .ToListAsync();
+            }
+            else 
+            {
+                return await _context.Products.ToListAsync();
+            }
+            
+            
         }
 
         public async Task<Product?> GetProductByIdAsync(int id)
