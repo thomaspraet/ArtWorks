@@ -6,17 +6,17 @@ using Microsoft.AspNetCore.Mvc;
 namespace ArtWorks.Web.Areas.Admin.Controllers
 {
     [Area("Admin")]
-    public class ArtistController : Controller
+    public class ProductController : Controller
     {
-        private readonly IArtistService _artistService;
+        private readonly IProductService _artistService;
 
-        public ArtistController(IArtistService artistService)
+        public ProductController(IProductService artistService)
         {
             _artistService = artistService;
         }
         public async Task<IActionResult> Index()
         {
-            var artists = await _artistService.GetAllArtistsAsync();
+            var artists = await _artistService.GetAllProductsAsync();
             return View(artists);
         }
         public async Task<IActionResult> Create()
@@ -26,11 +26,11 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
         [HttpPost]
         [ValidateAntiForgeryToken]
         [ActionName("Create")]
-        public async Task<IActionResult> CreatePOST(Artist artist)
+        public async Task<IActionResult> CreatePOST(Product artist)
         {
             if (ModelState.IsValid)
             {
-                await _artistService.CreateArtistAsync(artist);
+                await _artistService.CreateProductAsync(artist);
                 return RedirectToAction("Index");
             }
             return View();
@@ -41,7 +41,7 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
             {
                 return NotFound();
             }
-            var artist = await _artistService.GetArtistByIdAsync(id.Value);
+            var artist = await _artistService.GetProductByIdAsync(id.Value);
             if (artist == null)
             {
                 return NotFound();
@@ -51,11 +51,11 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
         [HttpPost]
         [ValidateAntiForgeryToken]
         [ActionName("Edit")]
-        public async Task<IActionResult> EditPOST(Artist artist)
+        public async Task<IActionResult> EditPOST(Product artist)
         {
             if (ModelState.IsValid)
             {
-                await _artistService.EditArtistAsync(artist);
+                await _artistService.EditProductAsync(artist);
                 return RedirectToAction("Index");
             }
             return View();
@@ -67,7 +67,7 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
             {
                 return NotFound();
             }
-            var artist = await _artistService.GetArtistByIdAsync(id.Value);
+            var artist = await _artistService.GetProductByIdAsync(id.Value);
             if (artist == null)
             {
                 return NotFound();
@@ -79,7 +79,7 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
         [ActionName("Delete")]
         public async Task<IActionResult> DeletePOST(int id)
         {
-            await _artistService.DeleteArtistAsync(id);
+            await _artistService.DeleteProductAsync(id);
             return RedirectToAction("Index");
         }
     }
