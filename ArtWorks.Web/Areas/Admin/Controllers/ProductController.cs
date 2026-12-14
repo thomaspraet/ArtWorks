@@ -1,7 +1,6 @@
 ﻿using ArtWorks.Business.Services.IServices;
 using ArtWorks.DataAccess.Data;
 using ArtWorks.Models;
-using Humanizer;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ArtWorks.Web.Areas.Admin.Controllers
@@ -17,13 +16,28 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
         }
         public async Task<IActionResult> Index()
         {
-            var products = await _productService.GetAllProductsAsync(true, true);
+            var products = await _productService.GetAllProductsAsync();
             return View(products);
         }
-        
-        public async Task<IActionResult> CreUp(int? id)
+        public async Task<IActionResult> Create()
         {
-            if (id == null || id == 0)
+            return View();
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        [ActionName("Create")]
+        public async Task<IActionResult> CreatePOST(Product product)
+        {
+            if (ModelState.IsValid)
+            {
+                await _productService.CreateProductAsync(product);
+                return RedirectToAction("Index");
+            }
+            return View();
+        }
+        public async Task<IActionResult> Edit(int? id)
+        {
+            if(id == null || id == 0)
             {
                 return NotFound();
             }
@@ -36,8 +50,8 @@ namespace ArtWorks.Web.Areas.Admin.Controllers
         }
         [HttpPost]
         [ValidateAntiForgeryToken]
-        [ActionName("CreUp")]
-        public async Task<IActionResult> CreUpPOST(Product product)
+        [ActionName("Edit")]
+        public async Task<IActionResult> EditPOST(Product product)
         {
             if (ModelState.IsValid)
             {

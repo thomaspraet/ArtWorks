@@ -1,6 +1,6 @@
 @model IEnumerable<Technic>
 
-<div class="container-fluid">
+<div class="container py-5">
     <div class="card border shadow-sm overflow-hidden">
         <div class="card-header text-white py-3 px-4 d-flex align-items-center justify-content-between" style="background: linear-gradient(to right, #84b133, #515c6a, #dfe056);">
             <div>
@@ -21,7 +21,6 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- Sample Row - Students will replace with @@foreach loop -->
                     <tr>
                         @foreach (var item in Model)
                         {
