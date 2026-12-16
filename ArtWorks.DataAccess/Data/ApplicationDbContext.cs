@@ -122,7 +122,85 @@ namespace ArtWorks.DataAccess.Data
 
             );
 
-            
+            builder.Entity<Product>().HasData(
+                new Product
+                {
+                    Id = 1,
+                    Title = "geen titel",
+                    Dimensions = "90 x 65",
+                    ArtistId = 1,
+                    TechnicId = 2,
+                    ImageUrl = "~/images/products/NBAIL001.png"
+                },
+
+                new Product
+                {
+                    Id = 2,
+                    Title = "De avond",
+                    Dimensions = "198x220",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/products/EBAU002.png"
+
+
+                },
+
+                new Product
+                {
+                    Id = 3,
+                    Title = "Niets is definitief behalve de dood",
+                    Dimensions = "245x320",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/products/EBAU001.png"
+
+                },
+
+                new Product
+                {
+                    Id = 4,
+                    Title = "Dromen zijn de vleugels van de nacht",
+                    Dimensions = "200x215",
+                    ArtistId = 4,
+                    TechnicId = 16,
+                    ImageUrl = "~/images/products/EBAU003.png"
+
+                },
+
+                new Product
+                {
+                    Id = 5,
+                    Title = "Geisha Hoerke",
+                    Dimensions = "240x210",
+                    ArtistId = 21,
+                    TechnicId = 12,
+                    ImageUrl = "~/images/products/PDP001.png"
+
+                },
+
+                new Product
+                {
+                    Id = 6,
+                    Title = "De zeven leeftijden van de mens",
+                    Dimensions = "200x195",
+                    ArtistId = 9,
+                    TechnicId = 27,
+                    ImageUrl = "~/images/products/PBRU001.png"
+
+                },
+
+                new Product
+                {
+                    Id = 7,
+                    Title = "geen titel",
+                    Dimensions = "297x210",
+                    ArtistId = 7,
+                    TechnicId = 2,
+                    ImageUrl = "~/images/products/ABER002.png"
+
+                }
+
+                );
         }
     }
 }

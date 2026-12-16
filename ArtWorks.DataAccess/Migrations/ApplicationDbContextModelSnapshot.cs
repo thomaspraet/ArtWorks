@@ -627,6 +627,71 @@ namespace ArtWorks.DataAccess.Migrations
                     b.HasIndex("TechnicId");
 
                     b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            ArtistId = 1,
+                            Dimensions = "90 x 65",
+                            ImageUrl = "~/images/products/NBAIL001.png",
+                            TechnicId = 2,
+                            Title = "geen titel"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            ArtistId = 4,
+                            Dimensions = "198x220",
+                            ImageUrl = "~/images/products/EBAU002.png",
+                            TechnicId = 16,
+                            Title = "De avond"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            ArtistId = 4,
+                            Dimensions = "245x320",
+                            ImageUrl = "~/images/products/EBAU001.png",
+                            TechnicId = 16,
+                            Title = "Niets is definitief behalve de dood"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            ArtistId = 4,
+                            Dimensions = "200x215",
+                            ImageUrl = "~/images/products/EBAU003.png",
+                            TechnicId = 16,
+                            Title = "Dromen zijn de vleugels van de nacht"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            ArtistId = 21,
+                            Dimensions = "240x210",
+                            ImageUrl = "~/images/products/PDP001.png",
+                            TechnicId = 12,
+                            Title = "Geisha Hoerke"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            ArtistId = 9,
+                            Dimensions = "200x195",
+                            ImageUrl = "~/images/products/PBRU001.png",
+                            TechnicId = 27,
+                            Title = "De zeven leeftijden van de mens"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            ArtistId = 7,
+                            Dimensions = "297x210",
+                            ImageUrl = "~/images/products/ABER002.png",
+                            TechnicId = 2,
+                            Title = "geen titel"
+                        });
                 });
 
             modelBuilder.Entity("ArtWorks.Models.Technic", b =>

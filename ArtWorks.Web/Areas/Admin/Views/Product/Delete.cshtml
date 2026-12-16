@@ -3,8 +3,8 @@
 <div class="container py-5">
     <div class="card border shadow-sm overflow-hidden">
         <div class="card-header text-white py-3 px-4" style="background: linear-gradient(to right, #84b133, #515c6a, #dfe056);">
-            <h5 class="mb-0 fw-bold"><i class="bi bi-plus-lg me-2"></i>Verwijder kunstenaar</h5>
-            <p class="mb-0 small" style="color: #eeeeee;">Beheer kunstenaars</p>
+            <h5 class="mb-0 fw-bold"><i class="bi bi-grid me-2"></i>Verwijder kunstwerk</h5>
+            <p class="mb-0 small" style="color: #eeeeee;">Beheer kunstwerken</p>
         </div>
         <div class="card-body p-4">
             <div class="col-md-4">
@@ -12,7 +12,7 @@
                     <input asp-for="Id" hidden />
                     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
                     <input type="hidden" asp-for="Id" />
-                    <<div class="form-group pb-3">
+                    <div class="form-group pb-3">
                         <label asp-for="Title" class="control-label"></label>
                         <input readonly asp-for="Title" class="form-control" />
                     </div>

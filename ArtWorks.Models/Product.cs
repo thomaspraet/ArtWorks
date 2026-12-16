@@ -17,10 +17,14 @@ namespace ArtWorks.Models
         [Required]
         public string Dimensions { get; set; } = string.Empty;
 
+        [ValidateNever]
         public Technic? Technic { get; set; }
+        [Display(Name = "Techniek")]
         public int TechnicId { get; set; }
 
+        [ValidateNever]
         public Artist? Artist { get; set; }
+        [Display(Name = "Kunstenaar")]
         public int ArtistId { get; set; }
 
         [ValidateNever]

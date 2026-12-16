@@ -4,27 +4,26 @@
     <div class="card border shadow-sm overflow-hidden">
         <div class="card-header text-white py-3 px-4 d-flex align-items-center justify-content-between" style="background: linear-gradient(to right, #84b133, #515c6a, #dfe056);">
             <div>
-                <h5 class="mb-0 fw-bold"><i class="bi bi-grid me-2"></i>Kunstenaars</h5>
-                <p class="mb-0 small" style="color: #eeeeee;">Beheer kunstenaars</p>
+                <h5 class="mb-0 fw-bold"><i class="bi bi-grid me-2"></i>Kunstwerken</h5>
+                <p class="mb-0 small" style="color: #eeeeee;">Beheer kunstwerken</p>
             </div>
-            <a asp-controller="Product" asp-action="Create" class="btn btn-sm btn-outline-light fw-semibold d-inline-flex align-items-center gap-1">
-                <i class="bi bi-plus-lg"></i> Nieuwe kunstenaar
+            <a asp-controller="Product" asp-action="CreUp" class="btn btn-sm btn-outline-light fw-semibold d-inline-flex align-items-center gap-1">
+                <i class="bi bi-plus-lg"></i> Nieuw kunstwerk
             </a>
         </div>
         <div class="table-responsive">
             <table class="table-styled">
                 <thead>
                     <tr>
-                        <th>Titel</th>
-                        <th>Afmetingen</th>
-                        <th>Techniek</th>
-                        <th>Kunstenaar</th>
-                        <th>ImageUrl</th>
-                        <th class="text-end">Actions</th>
+                        <th width="28%">Titel</th>
+                        <th width="10%">Afmetingen</th>
+                        <th width="15%">Techniek</th>
+                        <th width="10%">Kunstenaar</th>
+                        <th width="12%">ImageUrl</th>
+                        <th width="20%" class="text-end">Actions</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- Sample Row - Students will replace with @@foreach loop -->
                     <tr>
                         @foreach (var item in Model)
                         {
@@ -45,7 +44,7 @@
                                     @Html.DisplayFor(model => item.ImageUrl)
                                 </td>
                                 <td class="text-end">
-                                    <a class="btn btn-outline-success" asp-action="Edit" asp-route-id="@item.Id">Edit</a> &nbsp;&nbsp;
+                                    <a class="btn btn-outline-success" asp-action="CreUp" asp-route-id="@item.Id">Edit</a> &nbsp;&nbsp;
                                     <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
                                 </td>
                             </tr>
